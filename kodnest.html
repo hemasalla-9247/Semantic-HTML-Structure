@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KodNest Times</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e3f2fd,#fce4ec);
+    padding:20px;
+}
+
+.container{
+    max-width:1300px;
+    margin:auto;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.header{
+    background:linear-gradient(90deg,#0d47a1,#1976d2,#42a5f5);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.header h1{
+    font-size:4rem;
+}
+
+.header p{
+    letter-spacing:4px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    background:#1565c0;
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.hero{
+    text-align:center;
+    padding:30px;
+}
+
+.hero h2{
+    font-size:2.8rem;
+    color:#0d47a1;
+    margin-bottom:20px;
+}
+
+.hero img{
+    width:100%;
+    max-height:500px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.upload-box{
+    text-align:center;
+    margin:20px;
+}
+
+.upload-box input{
+    padding:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+    padding:20px;
+}
+
+.left{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.sidebar{
+    background:linear-gradient(180deg,#1565c0,#42a5f5);
+    color:white;
+    border-radius:15px;
+    padding:20px;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.fact{
+    background:rgba(255,255,255,.15);
+    margin-bottom:10px;
+    padding:12px;
+    border-radius:10px;
+}
+
+.student{
+    background:white;
+    color:#333;
+    margin-top:20px;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.student img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.footer h2{
+    margin-bottom:10px;
+}
+
+@media(max-width:900px){
+
+.grid{
+    grid-template-columns:1fr;
+}
+
+.left{
+    grid-template-columns:1fr;
+}
+
+.header h1{
+    font-size:2.5rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>KODNEST TIMES</h1>
+        <p>EDUCATE • EMPOWER • EXCEL</p>
+    </div>
+
+    <div class="navbar">
+        <a href="#">Home</a>
+        <a href="#">Technology</a>
+        <a href="#">Placements</a>
+        <a href="#">Courses</a>
+        <a href="#">Stories</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="upload-box">
+        <h3>Upload Hero Image</h3>
+        <input type="file" id="heroUpload">
+    </div>
+
+    <div class="hero">
+        <h2>KodNest Empowering Thousands of Students Across India</h2>
+        <img id="heroImage"
+        src="c:\Users\hemas\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2026-06-22 141238.png"
+        alt="Hero">
+    </div>
+
+    <div class="grid">
+
+        <div class="left">
+
+            <div class="card">
+                <img src="c:\Users\hemas\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2026-06-22 141507.png">
+                <div class="card-content">
+                    <h3>The Rise of KodNest</h3>
+                    <p>Industry-ready training with practical learning and projects.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\hemas\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2026-06-22 115139.png">
+                <div class="card-content">
+                    <h3>Placement Success</h3>
+                    <p>Students secure positions in top technology companies.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\hemas\AppData\Local\Packages\Microsoft.ScreenSketch_8wekyb3d8bbwe\TempState\Screenshot 2026-06-22 114701.png">
+                <div class="card-content">
+                    <h3>Industry Learning</h3>
+                    <p>Hands-on coding, mock interviews, and real-world exposure.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="c:\Users\hemas\Pictures\Screenshot 2026-06-22 113908.png">
+                <div class="card-content">
+                    <h3>Career Growth</h3>
+                    <p>Mentorship and guidance from industry experts.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="sidebar">
+
+            <h2>Quick Facts</h2>
+
+            <div class="fact">🚀 Java Full Stack Training</div>
+            <div class="fact">💻 Python Development</div>
+            <div class="fact">📊 Data Structures</div>
+            <div class="fact">🎯 Mock Interviews</div>
+            <div class="fact">🏆 Placement Assistance</div>
+
+            <div class="student">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                <h3>Student Voice</h3>
+                <p>
+                    "KodNest transformed my coding skills and helped me get placed."
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <h2>Join The KodNest Family</h2>
+        <p>Learn • Code • Succeed</p>
+    </div>
+
+</div>
+
+<script>
+document.getElementById("heroUpload")
+.addEventListener("change", function(e){
+
+const file = e.target.files[0];
+
+if(file){
+    document.getElementById("heroImage").src =
+    URL.createObjectURL(file);
+}
+});
+</script>
+
+</body>
+</html>
